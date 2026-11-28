@@ -1,0 +1,18 @@
+{
+  "synthetic_rows": 500000,
+  "clean_rows": 499975,
+  "weekly_observations": 1872,
+  "mean_mape_by_model": {
+    "Random Forest": 7.835,
+    "ETS": 8.219,
+    "Seasonal Naive": 8.219
+  },
+  "selected_models_mean_mape": 7.311,
+  "baseline_mean_mape": 8.219,
+  "segments_beating_baseline": "7/12",
+  "historical_start": "2023-12-04",
+  "historical_end": "2026-11-23",
+  "forecast_start": "2026-11-30",
+  "forecast_end": "2027-02-22",
+  "synthetic_data_only": true
+}
